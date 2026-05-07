@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مزروع | متجر الأدوات الزراعية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo"><i class="fas fa-leaf"></i> مزروع</div>
+        <nav>
+            <ul>
+                <li><a href="#">الرئيسية</a></li>
+                <li><a href="#">المنتجات</a></li>
+                <li><a href="#">من نحن</a></li>
+                <li><a href="#">اتصل بنا</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon" onclick="toggleCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>كل ما يحتاجه مزارعك في مكان واحد</h1>
+            <p>أدوات احترافية، بذور منتقاة، وأنظمة ري حديثة.</p>
+            <button class="cta-btn">تسوق الآن</button>
+        </div>
+    </section>
+
+    <section class="categories">
+        <h2>أقسام المتجر</h2>
+        <div class="cat-grid" id="category-filters">
+            <div class="cat-card active" data-category="all" onclick="filterCategory('all')">كل الفئات</div>
+            <div class="cat-card" data-category="tools" onclick="filterCategory('tools')">أدوات يدوية</div>
+            <div class="cat-card" data-category="irrigation" onclick="filterCategory('irrigation')">أنظمة ري وتوزيع</div>
+            <div class="cat-card" data-category="seeds" onclick="filterCategory('seeds')">بذور وأسمدة</div>
+            <div class="cat-card" data-category="safety" onclick="filterCategory('safety')">معدات حماية</div>
+            <div class="cat-card" data-category="garden" onclick="filterCategory('garden')">مستلزمات الحدائق</div>
+        </div>
+    </section>
+
+    <section class="products">
+        <h2>منتجاتنا المختارة</h2>
+        <div class="product-grid" id="product-list"></div>
+    </section>
+
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>سلة التسوق</h3>
+            <button onclick="toggleCart()">&times;</button>
+        </div>
+        <div id="cart-items" class="cart-items">
+            </div>
+        <div class="cart-total">
+            <p>الإجمالي: <span id="total-price">0</span> ج.م</p>
+            <button class="checkout-btn">إتمام الشراء</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 متجر مزروع - جميع الحقوق محفوظة</p>
+            <div class="footer-contact">
+                <span>تواصل معنا:</span>
+                <a href="mailto:fristhacker7@gmail.com">fristhacker7@gmail.com</a>
+                <span>|</span>
+                <a href="tel:+201206702110">+201206702110</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
